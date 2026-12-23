@@ -1,0 +1,13 @@
+manifest:
+  self:
+    path: models/libs/submodule1
+
+  projects:
+    #  Projects are identified by name. If the same name occurs in multiple manifests, the first definition is used, and
+    #  subsequent definitions are ignored.
+    #
+    #  (we have already imported SystemC 3.0.3 in root manifest, so this import statement shall be ignored.)
+    - name: systemc
+      url: https://github.com/accellera-official/systemc
+      path: frameworks/systemc
+      revision: 3.0.2
